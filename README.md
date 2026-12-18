@@ -1,3 +1,5 @@
+<p align="center"><a href="https://github.com/rahulwaskale99"><img src="https://raw.githubusercontent.com/rahulwaskale99/rahulwaskale99/main/gallery/signature.svg" width="145" alt="waskel_ji"></a><br><sub>expense-tracker-api &nbsp; · &nbsp; <a href="https://rahulwaskale99.github.io/stressframe/?guide=expense-tracker-api">Quick start &amp; optional AI help</a></sub></p>
+
 # expense-tracker-api
 
 A REST API for recording and reviewing personal expenses. It supports the usual create, read, update, and delete operations, filtering by category or date, and a monthly summary.
